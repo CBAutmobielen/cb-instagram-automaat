@@ -1,21 +1,19 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Friday 27-11-2026 15:32 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Saturday 28-11-2026 14:48 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ⚠️ 1 fout(en)
 
 | | |
 |---|---|
-| Auto's op de website | 18 (16 beschikbaar) |
-| Verkoopklaar-controle | 18 auto's bekeken: 13 al op Instagram, 1 in wachtrij, 1 nog niet verkoopklaar, 3 oude voorraad |
+| Auto's op de website | onbekend (? beschikbaar) |
+| Verkoopklaar-controle | niet uitgevoerd |
 | Nieuw verkoopklaar | 0 |
-| Vandaag gepubliceerd | MINI 3-Deurs 2.0 Cooper S Chili Serious Business (story gemaakt, niet gepost) |
+| Vandaag gepubliceerd | niets |
 | In de wachtrij | 0 |
 | Verkocht / uit wachtrij | geen |
 
-## Prijs- en kilometerwijzigingen
+## Fouten
 
-- Hyundai Tucson 1.6 T-GDi Comfort 4WD: prijs € 16.800 -> € 16.750
-- Volkswagen Golf Variant 1.0 TSI Trendline 116PK: prijs € 13.800 -> € 13.700
-- Volkswagen Polo 1.0 TSI Life Business DSG: prijs € 18.400 -> € 18.900
+- Website: aanbodpagina gaf 0 auto's; mogelijk storing of gewijzigde website. Er is niets aangepast.
 
 ## Wachtrij
 
@@ -32,21 +30,9 @@ Leeg. Nieuwe auto's op de website komen hier automatisch in.
 | 2026-10-27 10:54 | Volkswagen Polo 1.0 TSI 81kW UNITED | [bekijk](https://www.instagram.com/p/De_lOXOloTr/) |
 | 2026-10-22 17:16 | Audi A3 Sportback 1.4 e-tron PHEV Ambition Pro Line plus | [bekijk](https://www.instagram.com/p/DezSIhdkYf_/) |
 
-## Op de site, nog niet verkoopklaar
-
-Bij iedere controle opnieuw bekeken. Zodra er een vraagprijs én echte foto's staan, gaan ze automatisch in de wachtrij, ook als ze al weken op de site staan.
-
-| Auto | Op de site sinds | Wat ontbreekt | Marktplaats |
-|---|---|---|---|
-| [Verkocht Volkswagen Golf 2.0 GTI TCR](https://www.cbautomobielen.nl/aanbod/volkswagen-golf-2-0-gti-tcr-55645760) | 2026-10-22 | nog geen vraagprijs (Op aanvraag) | niet gevonden |
-
 ## Verloop van deze run
 
 ```
-Instagram verbonden: @cbautomobielen | token: vernieuwd, geldig tot ca. 2027-01-26
+Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
-Website: 18 auto's gevonden, 16 beschikbaar
-Verkoopklaar-controle: 18 auto's bekeken | al op Instagram 13 | in wachtrij 1 (waarvan 0 nieuw) | nog niet verkoopklaar 1 | oude voorraad 3
-STORY gemaakt: MINI 3-Deurs 2.0 Cooper S Chili Serious Business -> stories/2026-11-27/58415390.png
-Geen nieuwe auto's om te publiceren.
 ```
