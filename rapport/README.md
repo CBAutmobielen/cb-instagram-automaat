@@ -1,6 +1,6 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Saturday 28-11-2026 14:48 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ⚠️ 1 fout(en)
+**Laatste controle:** Saturday 28-11-2026 22:29 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ⚠️ 1 fout(en)
 
 | | |
 |---|---|
