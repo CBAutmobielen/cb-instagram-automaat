@@ -245,7 +245,7 @@
    "status": "gepubliceerd",
    "beschikbaar": true,
    "ontdekt": "2026-10-22",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 11.900",
    "kilometerstand": "174.735 km",
    "bouwjaar": "2015",
@@ -313,7 +313,7 @@
    "status": "bestaand",
    "beschikbaar": true,
    "ontdekt": "2026-10-22",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 34.900",
    "kilometerstand": "81.568 km",
    "bouwjaar": null,
@@ -349,9 +349,9 @@
    "url": "https://www.cbautomobielen.nl/aanbod/fiat-500-1-2-lounge-57700474",
    "titel": "Fiat 500 1.2 Lounge",
    "status": "gepubliceerd",
-   "beschikbaar": true,
+   "beschikbaar": false,
    "ontdekt": "2026-10-31",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 8.900",
    "kilometerstand": "107.177 km",
    "bouwjaar": "2019",
@@ -419,8 +419,8 @@
    "status": "gepubliceerd",
    "beschikbaar": true,
    "ontdekt": "2026-10-29",
-   "laatst_gezien": "2026-11-27",
-   "prijs": "€ 16.750",
+   "laatst_gezien": "2026-11-29",
+   "prijs": "€ 16.800",
    "kilometerstand": "86.216 km",
    "bouwjaar": "2017",
    "afbeeldingen_status": "OK",
@@ -500,6 +500,12 @@
      "veld": "prijs",
      "oud": "€ 16.800",
      "nieuw": "€ 16.750"
+    },
+    {
+     "datum": "2026-11-29",
+     "veld": "prijs",
+     "oud": "€ 16.750",
+     "nieuw": "€ 16.800"
     }
    ],
    "klaar": {
@@ -523,7 +529,7 @@
    "status": "bestaand",
    "beschikbaar": true,
    "ontdekt": "2026-10-22",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 6.400",
    "kilometerstand": "139.793 km",
    "bouwjaar": null,
@@ -597,7 +603,7 @@
    "status": "gepubliceerd",
    "beschikbaar": false,
    "ontdekt": "2026-11-01",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 8.800",
    "kilometerstand": "188.975 km",
    "bouwjaar": "2013",
@@ -663,7 +669,7 @@
    "status": "verkocht",
    "beschikbaar": true,
    "ontdekt": "2026-11-07",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 16.800",
    "kilometerstand": "55.366 km",
    "bouwjaar": null,
@@ -728,7 +734,7 @@
    "status": "niet_klaar",
    "beschikbaar": false,
    "ontdekt": "2026-10-22",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": null,
    "kilometerstand": "117.717 km",
    "bouwjaar": null,
@@ -750,7 +756,7 @@
    ],
    "niet_klaar_reden": "nog geen vraagprijs (Op aanvraag)",
    "klaar": {
-    "datum": "2026-11-27",
+    "datum": "2026-11-29",
     "prijs": null,
     "fotos": null,
     "marktplaats": null
@@ -767,8 +773,8 @@
    "status": "bestaand",
    "beschikbaar": true,
    "ontdekt": "2026-10-22",
-   "laatst_gezien": "2026-11-27",
-   "prijs": "€ 13.700",
+   "laatst_gezien": "2026-11-29",
+   "prijs": "€ 12.900",
    "kilometerstand": "95.583 km",
    "bouwjaar": null,
    "afbeeldingen_status": "nog niet gemaakt",
@@ -833,6 +839,12 @@
      "veld": "prijs",
      "oud": "€ 13.800",
      "nieuw": "€ 13.700"
+    },
+    {
+     "datum": "2026-11-29",
+     "veld": "prijs",
+     "oud": "€ 13.700",
+     "nieuw": "€ 12.900"
     }
    ],
    "klaar": {
@@ -956,7 +968,7 @@
    "status": "verkocht",
    "beschikbaar": true,
    "ontdekt": "2026-11-06",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 16.900",
    "kilometerstand": "32.422 km",
    "bouwjaar": null,
@@ -1021,7 +1033,7 @@
    "status": "bestaand",
    "beschikbaar": true,
    "ontdekt": "2026-10-22",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 18.900",
    "kilometerstand": "24.484 km",
    "bouwjaar": null,
@@ -1174,7 +1186,7 @@
    "status": "verkocht",
    "beschikbaar": true,
    "ontdekt": "2026-11-07",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 8.900",
    "kilometerstand": "114.828 km",
    "bouwjaar": null,
@@ -1233,7 +1245,7 @@
    "status": "story_gemaakt",
    "beschikbaar": true,
    "ontdekt": "2026-11-14",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 6.400",
    "kilometerstand": "127.743 km",
    "bouwjaar": null,
@@ -1271,7 +1283,7 @@
    "status": "story_gemaakt",
    "beschikbaar": true,
    "ontdekt": "2026-11-15",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 16.900",
    "kilometerstand": "42.832 km",
    "bouwjaar": null,
@@ -1302,8 +1314,8 @@
    "status": "story_gemaakt",
    "beschikbaar": true,
    "ontdekt": "2026-11-15",
-   "laatst_gezien": "2026-11-27",
-   "prijs": "€ 11.400",
+   "laatst_gezien": "2026-11-29",
+   "prijs": "€ 10.900",
    "kilometerstand": "82.484 km",
    "bouwjaar": null,
    "afbeeldingen_status": "nog niet gemaakt",
@@ -1314,7 +1326,14 @@
    "instagram_permalink": null,
    "pogingen": 0,
    "fouten": [],
-   "wijzigingen": [],
+   "wijzigingen": [
+    {
+     "datum": "2026-11-29",
+     "veld": "prijs",
+     "oud": "€ 11.400",
+     "nieuw": "€ 10.900"
+    }
+   ],
    "eerst_op_site": "2026-11-15",
    "verkoopklaar_sinds": "2026-11-15",
    "klaar": {
@@ -1333,7 +1352,7 @@
    "status": "story_gemaakt",
    "beschikbaar": true,
    "ontdekt": "2026-11-22",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 8.900",
    "kilometerstand": "93.089 km",
    "bouwjaar": null,
@@ -1364,7 +1383,7 @@
    "status": "story_gemaakt",
    "beschikbaar": true,
    "ontdekt": "2026-11-24",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 16.900",
    "kilometerstand": "128.405 km",
    "bouwjaar": null,
@@ -1395,9 +1414,9 @@
    "status": "story_gemaakt",
    "beschikbaar": true,
    "ontdekt": "2026-11-26",
-   "laatst_gezien": "2026-11-27",
+   "laatst_gezien": "2026-11-29",
    "prijs": "€ 13.900",
-   "kilometerstand": "111.469 km",
+   "kilometerstand": "111.616 km",
    "bouwjaar": null,
    "afbeeldingen_status": "nog niet gemaakt",
    "caption_status": "nog niet gemaakt",
@@ -1419,6 +1438,12 @@
      "veld": "kilometerstand",
      "oud": "111.000 km",
      "nieuw": "111.469 km"
+    },
+    {
+     "datum": "2026-11-29",
+     "veld": "kilometerstand",
+     "oud": "111.469 km",
+     "nieuw": "111.616 km"
     }
    ],
    "klaar": {
@@ -1906,6 +1931,14 @@
    "fouten": [
     "Website: aanbodpagina gaf 0 auto's; mogelijk storing of gewijzigde website. Er is niets aangepast."
    ]
+  },
+  {
+   "datum": "2026-11-29",
+   "tijd": "14:55",
+   "modus": "dagelijks",
+   "nieuw": 0,
+   "gepubliceerd": null,
+   "fouten": []
   }
  ]
 }

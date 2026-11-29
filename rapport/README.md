@@ -1,19 +1,22 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Saturday 28-11-2026 22:29 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ⚠️ 1 fout(en)
+**Laatste controle:** Sunday 29-11-2026 14:54 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
-| Auto's op de website | onbekend (? beschikbaar) |
-| Verkoopklaar-controle | niet uitgevoerd |
+| Auto's op de website | 18 (15 beschikbaar) |
+| Verkoopklaar-controle | 18 auto's bekeken: 14 al op Instagram, 0 in wachtrij, 1 nog niet verkoopklaar, 3 oude voorraad |
 | Nieuw verkoopklaar | 0 |
 | Vandaag gepubliceerd | niets |
 | In de wachtrij | 0 |
 | Verkocht / uit wachtrij | geen |
 
-## Fouten
+## Prijs- en kilometerwijzigingen
 
-- Website: aanbodpagina gaf 0 auto's; mogelijk storing of gewijzigde website. Er is niets aangepast.
+- Hyundai Tucson 1.6 T-GDi Comfort 4WD: prijs € 16.750 -> € 16.800
+- MINI 3-Deurs 2.0 Cooper S Chili Serious Business: kilometerstand 111.469 km -> 111.616 km
+- Suzuki Swift 1.2 Comfort: prijs € 11.400 -> € 10.900
+- Volkswagen Golf Variant 1.0 TSI Trendline 116PK: prijs € 13.700 -> € 12.900
 
 ## Wachtrij
 
@@ -30,9 +33,22 @@ Leeg. Nieuwe auto's op de website komen hier automatisch in.
 | 2026-10-27 10:54 | Volkswagen Polo 1.0 TSI 81kW UNITED | [bekijk](https://www.instagram.com/p/De_lOXOloTr/) |
 | 2026-10-22 17:16 | Audi A3 Sportback 1.4 e-tron PHEV Ambition Pro Line plus | [bekijk](https://www.instagram.com/p/DezSIhdkYf_/) |
 
+## Op de site, nog niet verkoopklaar
+
+Bij iedere controle opnieuw bekeken. Zodra er een vraagprijs én echte foto's staan, gaan ze automatisch in de wachtrij, ook als ze al weken op de site staan.
+
+| Auto | Op de site sinds | Wat ontbreekt | Marktplaats |
+|---|---|---|---|
+| [Verkocht Volkswagen Golf 2.0 GTI TCR](https://www.cbautomobielen.nl/aanbod/volkswagen-golf-2-0-gti-tcr-55645760) | 2026-10-22 | nog geen vraagprijs (Op aanvraag) | niet gevonden |
+
 ## Verloop van deze run
 
 ```
 Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
+Website: 18 auto's gevonden, 15 beschikbaar
+Verkoopklaar-controle: 18 auto's bekeken | al op Instagram 14 | in wachtrij 0 (waarvan 0 nieuw) | nog niet verkoopklaar 1 | oude voorraad 3
+Vandaag is geen publicatiedag (publicatiedagen: di, vr). Website gecontroleerd, wachtrij bijgewerkt.
+Geen nieuwe auto's: vandaag geen stories.
+Geen nieuwe auto's om te publiceren.
 ```
