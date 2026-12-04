@@ -245,7 +245,7 @@
    "status": "gepubliceerd",
    "beschikbaar": true,
    "ontdekt": "2026-10-22",
-   "laatst_gezien": "2026-12-01",
+   "laatst_gezien": "2026-12-04",
    "prijs": "€ 11.900",
    "kilometerstand": "174.735 km",
    "bouwjaar": "2015",
@@ -311,7 +311,7 @@
    "url": "https://www.cbautomobielen.nl/aanbod/audi-q3-sportback-45-tfsi-quattro-pro-line-s-54894007",
    "titel": "Audi Q3 Sportback 45 TFSI quattro Pro Line S",
    "status": "bestaand",
-   "beschikbaar": true,
+   "beschikbaar": false,
    "ontdekt": "2026-10-22",
    "laatst_gezien": "2026-12-01",
    "prijs": "€ 34.900",
@@ -351,7 +351,7 @@
    "status": "gepubliceerd",
    "beschikbaar": false,
    "ontdekt": "2026-10-31",
-   "laatst_gezien": "2026-12-01",
+   "laatst_gezien": "2026-12-04",
    "prijs": "€ 8.900",
    "kilometerstand": "107.177 km",
    "bouwjaar": "2019",
@@ -419,8 +419,8 @@
    "status": "gepubliceerd",
    "beschikbaar": true,
    "ontdekt": "2026-10-29",
-   "laatst_gezien": "2026-12-01",
-   "prijs": "€ 16.800",
+   "laatst_gezien": "2026-12-04",
+   "prijs": "€ 15.900",
    "kilometerstand": "86.216 km",
    "bouwjaar": "2017",
    "afbeeldingen_status": "OK",
@@ -506,6 +506,12 @@
      "veld": "prijs",
      "oud": "€ 16.750",
      "nieuw": "€ 16.800"
+    },
+    {
+     "datum": "2026-12-04",
+     "veld": "prijs",
+     "oud": "€ 16.800",
+     "nieuw": "€ 15.900"
     }
    ],
    "klaar": {
@@ -529,8 +535,8 @@
    "status": "bestaand",
    "beschikbaar": true,
    "ontdekt": "2026-10-22",
-   "laatst_gezien": "2026-12-01",
-   "prijs": "€ 6.400",
+   "laatst_gezien": "2026-12-04",
+   "prijs": "€ 6.500",
    "kilometerstand": "139.793 km",
    "bouwjaar": null,
    "afbeeldingen_status": "nog niet gemaakt",
@@ -583,6 +589,12 @@
      "veld": "prijs",
      "oud": "€ 6.250",
      "nieuw": "€ 6.400"
+    },
+    {
+     "datum": "2026-12-04",
+     "veld": "prijs",
+     "oud": "€ 6.400",
+     "nieuw": "€ 6.500"
     }
    ],
    "klaar": {
@@ -669,7 +681,7 @@
    "status": "verkocht",
    "beschikbaar": true,
    "ontdekt": "2026-11-07",
-   "laatst_gezien": "2026-12-01",
+   "laatst_gezien": "2026-12-04",
    "prijs": "€ 16.800",
    "kilometerstand": "55.366 km",
    "bouwjaar": null,
@@ -773,7 +785,7 @@
    "status": "bestaand",
    "beschikbaar": true,
    "ontdekt": "2026-10-22",
-   "laatst_gezien": "2026-12-01",
+   "laatst_gezien": "2026-12-04",
    "prijs": "€ 12.999",
    "kilometerstand": "95.583 km",
    "bouwjaar": null,
@@ -974,7 +986,7 @@
    "status": "verkocht",
    "beschikbaar": true,
    "ontdekt": "2026-11-06",
-   "laatst_gezien": "2026-12-01",
+   "laatst_gezien": "2026-12-04",
    "prijs": "€ 16.900",
    "kilometerstand": "32.422 km",
    "bouwjaar": null,
@@ -1039,8 +1051,8 @@
    "status": "bestaand",
    "beschikbaar": true,
    "ontdekt": "2026-10-22",
-   "laatst_gezien": "2026-12-01",
-   "prijs": "€ 18.900",
+   "laatst_gezien": "2026-12-04",
+   "prijs": "€ 18.800",
    "kilometerstand": "24.484 km",
    "bouwjaar": null,
    "afbeeldingen_status": "nog niet gemaakt",
@@ -1123,6 +1135,12 @@
      "veld": "prijs",
      "oud": "€ 18.400",
      "nieuw": "€ 18.900"
+    },
+    {
+     "datum": "2026-12-04",
+     "veld": "prijs",
+     "oud": "€ 18.900",
+     "nieuw": "€ 18.800"
     }
    ],
    "klaar": {
@@ -1192,8 +1210,8 @@
    "status": "verkocht",
    "beschikbaar": true,
    "ontdekt": "2026-11-07",
-   "laatst_gezien": "2026-12-01",
-   "prijs": "€ 8.900",
+   "laatst_gezien": "2026-12-04",
+   "prijs": "€ 8.800",
    "kilometerstand": "114.828 km",
    "bouwjaar": null,
    "afbeeldingen_status": "nog niet gemaakt",
@@ -1228,6 +1246,12 @@
      "veld": "kilometerstand",
      "oud": "115.000 km",
      "nieuw": "114.828 km"
+    },
+    {
+     "datum": "2026-12-04",
+     "veld": "prijs",
+     "oud": "€ 8.900",
+     "nieuw": "€ 8.800"
     }
    ],
    "klaar": {
@@ -1251,8 +1275,8 @@
    "status": "story_gemaakt",
    "beschikbaar": true,
    "ontdekt": "2026-11-14",
-   "laatst_gezien": "2026-12-01",
-   "prijs": "€ 6.400",
+   "laatst_gezien": "2026-12-04",
+   "prijs": "€ 5.900",
    "kilometerstand": "127.743 km",
    "bouwjaar": null,
    "afbeeldingen_status": "nog niet gemaakt",
@@ -1269,6 +1293,12 @@
      "veld": "prijs",
      "oud": "€ 6.900",
      "nieuw": "€ 6.400"
+    },
+    {
+     "datum": "2026-12-04",
+     "veld": "prijs",
+     "oud": "€ 6.400",
+     "nieuw": "€ 5.900"
     }
    ],
    "eerst_op_site": "2026-11-14",
@@ -1289,7 +1319,7 @@
    "status": "story_gemaakt",
    "beschikbaar": true,
    "ontdekt": "2026-11-15",
-   "laatst_gezien": "2026-12-01",
+   "laatst_gezien": "2026-12-04",
    "prijs": "€ 16.900",
    "kilometerstand": "42.832 km",
    "bouwjaar": null,
@@ -1320,8 +1350,8 @@
    "status": "story_gemaakt",
    "beschikbaar": true,
    "ontdekt": "2026-11-15",
-   "laatst_gezien": "2026-12-01",
-   "prijs": "€ 11.400",
+   "laatst_gezien": "2026-12-04",
+   "prijs": "€ 10.900",
    "kilometerstand": "82.484 km",
    "bouwjaar": null,
    "afbeeldingen_status": "nog niet gemaakt",
@@ -1344,6 +1374,12 @@
      "veld": "prijs",
      "oud": "€ 10.900",
      "nieuw": "€ 11.400"
+    },
+    {
+     "datum": "2026-12-04",
+     "veld": "prijs",
+     "oud": "€ 11.400",
+     "nieuw": "€ 10.900"
     }
    ],
    "eerst_op_site": "2026-11-15",
@@ -1360,11 +1396,11 @@
    "id": "58346938",
    "slug": "toyota-aygo-1-0-vvt-i-x-play-58346938",
    "url": "https://www.cbautomobielen.nl/aanbod/toyota-aygo-1-0-vvt-i-x-play-58346938",
-   "titel": "Toyota Aygo 1.0 VVT-i x-play",
+   "titel": "Verkocht Toyota Aygo 1.0 VVT-i x-play",
    "status": "story_gemaakt",
-   "beschikbaar": true,
+   "beschikbaar": false,
    "ontdekt": "2026-11-22",
-   "laatst_gezien": "2026-12-01",
+   "laatst_gezien": "2026-12-04",
    "prijs": "€ 8.900",
    "kilometerstand": "93.089 km",
    "bouwjaar": null,
@@ -1395,7 +1431,7 @@
    "status": "story_gemaakt",
    "beschikbaar": true,
    "ontdekt": "2026-11-24",
-   "laatst_gezien": "2026-12-01",
+   "laatst_gezien": "2026-12-04",
    "prijs": "€ 16.900",
    "kilometerstand": "128.405 km",
    "bouwjaar": null,
@@ -1426,7 +1462,7 @@
    "status": "story_gemaakt",
    "beschikbaar": true,
    "ontdekt": "2026-11-26",
-   "laatst_gezien": "2026-12-01",
+   "laatst_gezien": "2026-12-04",
    "prijs": "€ 13.900",
    "kilometerstand": "111.616 km",
    "bouwjaar": null,
@@ -1467,6 +1503,37 @@
    "eerst_op_site": "2026-11-25",
    "verkoopklaar_sinds": "2026-11-26",
    "story_datum": "2026-11-27"
+  },
+  "58606782": {
+   "id": "58606782",
+   "slug": "mini-3-deurs-2-0-cooper-s-58606782",
+   "url": "https://www.cbautomobielen.nl/aanbod/mini-3-deurs-2-0-cooper-s-58606782",
+   "titel": "MINI 3-Deurs 2.0 Cooper S",
+   "status": "story_gemaakt",
+   "beschikbaar": true,
+   "ontdekt": "2026-12-04",
+   "laatst_gezien": "2026-12-04",
+   "prijs": "€ 20.900",
+   "kilometerstand": "61.375 km",
+   "bouwjaar": null,
+   "afbeeldingen_status": "nog niet gemaakt",
+   "caption_status": "nog niet gemaakt",
+   "gepland": null,
+   "gepubliceerd_op": null,
+   "instagram_post_id": null,
+   "instagram_permalink": null,
+   "pogingen": 0,
+   "fouten": [],
+   "wijzigingen": [],
+   "eerst_op_site": "2026-12-04",
+   "verkoopklaar_sinds": "2026-12-04",
+   "klaar": {
+    "datum": "2026-12-04",
+    "prijs": "€ 20.900",
+    "fotos": 17,
+    "marktplaats": false
+   },
+   "story_datum": "2026-12-04"
   }
  },
  "runs": [
@@ -1966,6 +2033,14 @@
    "modus": "dagelijks",
    "nieuw": 0,
    "gepubliceerd": null,
+   "fouten": []
+  },
+  {
+   "datum": "2026-12-04",
+   "tijd": "16:35",
+   "modus": "dagelijks",
+   "nieuw": 1,
+   "gepubliceerd": "MINI 3-Deurs 2.0 Cooper S (story gemaakt, niet gepost)",
    "fouten": []
   }
  ]

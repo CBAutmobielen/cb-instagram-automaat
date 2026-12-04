@@ -1,15 +1,24 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Tuesday 01-12-2026 08:28 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Friday 04-12-2026 16:34 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
-| Auto's op de website | 16 (15 beschikbaar) |
-| Verkoopklaar-controle | 16 auto's bekeken: 13 al op Instagram, 0 in wachtrij, 0 nog niet verkoopklaar, 3 oude voorraad |
-| Nieuw verkoopklaar | 0 |
-| Vandaag gepubliceerd | niets |
+| Auto's op de website | 16 (14 beschikbaar) |
+| Verkoopklaar-controle | 16 auto's bekeken: 13 al op Instagram, 0 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
+| Nieuw verkoopklaar | 1: MINI 3-Deurs 2.0 Cooper S |
+| Vandaag gepubliceerd | MINI 3-Deurs 2.0 Cooper S (story gemaakt, niet gepost) |
 | In de wachtrij | 0 |
 | Verkocht / uit wachtrij | geen |
+
+## Prijs- en kilometerwijzigingen
+
+- Hyundai Tucson 1.6 T-GDi Comfort 4WD: prijs € 16.800 -> € 15.900
+- Kia Picanto 1.0 CVVT EconomyPlusLine: prijs € 6.400 -> € 6.500
+- Suzuki Swift 1.2 Comfort: prijs € 11.400 -> € 10.900
+- Toyota Aygo 1.0 VVT-i x-play: prijs € 6.400 -> € 5.900
+- Volkswagen Polo 1.0 TSI Life Business DSG: prijs € 18.900 -> € 18.800
+- Volkswagen up! 1.0 BMT move up!: prijs € 8.900 -> € 8.800
 
 ## Wachtrij
 
@@ -29,10 +38,12 @@ Leeg. Nieuwe auto's op de website komen hier automatisch in.
 ## Verloop van deze run
 
 ```
-Instagram verbonden: @cbautomobielen | token: recent vernieuwd
+Instagram verbonden: @cbautomobielen | token: vernieuwd, geldig tot ca. 2027-02-02
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
-Website: 16 auto's gevonden, 15 beschikbaar
-Verkoopklaar-controle: 16 auto's bekeken | al op Instagram 13 | in wachtrij 0 (waarvan 0 nieuw) | nog niet verkoopklaar 0 | oude voorraad 3
-Geen nieuwe auto's: vandaag geen stories.
+Website: 16 auto's gevonden, 14 beschikbaar
+op de site verschenen: MINI 3-Deurs 2.0 Cooper S
+VERKOOPKLAAR: MINI 3-Deurs 2.0 Cooper S (vraagprijs en echte foto's aanwezig; op de site sinds 2026-12-04) -> wachtrij
+Verkoopklaar-controle: 16 auto's bekeken | al op Instagram 13 | in wachtrij 0 (waarvan 1 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
+STORY gemaakt: MINI 3-Deurs 2.0 Cooper S -> stories/2026-12-04/58606782.png
 Geen nieuwe auto's om te publiceren.
 ```
