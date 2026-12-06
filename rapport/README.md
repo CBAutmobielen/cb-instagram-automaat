@@ -1,19 +1,21 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Saturday 05-12-2026 14:57 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Sunday 06-12-2026 15:06 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
-| Auto's op de website | 16 (14 beschikbaar) |
-| Verkoopklaar-controle | 16 auto's bekeken: 14 al op Instagram, 0 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
-| Nieuw verkoopklaar | 0 |
+| Auto's op de website | 17 (15 beschikbaar) |
+| Verkoopklaar-controle | 17 auto's bekeken: 14 al op Instagram, 0 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
+| Nieuw verkoopklaar | 1: MINI 3-Deurs 2.0 Cooper S Chili |
 | Vandaag gepubliceerd | niets |
-| In de wachtrij | 0 |
+| In de wachtrij | 1 |
 | Verkocht / uit wachtrij | geen |
 
 ## Wachtrij
 
-Leeg. Nieuwe auto's op de website komen hier automatisch in.
+| Gepland | Auto | Prijs | Ontdekt |
+|---|---|---|---|
+| 2026-12-08 | [MINI 3-Deurs 2.0 Cooper S Chili](https://www.cbautomobielen.nl/aanbod/mini-3-deurs-2-0-cooper-s-chili-58708698) | € 19.900 | 2026-12-06 |
 
 ## Laatst gepubliceerd
 
@@ -31,8 +33,10 @@ Leeg. Nieuwe auto's op de website komen hier automatisch in.
 ```
 Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
-Website: 16 auto's gevonden, 14 beschikbaar
-Verkoopklaar-controle: 16 auto's bekeken | al op Instagram 14 | in wachtrij 0 (waarvan 0 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
+Website: 17 auto's gevonden, 15 beschikbaar
+op de site verschenen: MINI 3-Deurs 2.0 Cooper S Chili
+VERKOOPKLAAR: MINI 3-Deurs 2.0 Cooper S Chili (vraagprijs en echte foto's aanwezig; op de site sinds 2026-12-06) -> wachtrij
+Verkoopklaar-controle: 17 auto's bekeken | al op Instagram 14 | in wachtrij 0 (waarvan 1 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
 Vandaag is geen publicatiedag (publicatiedagen: di, vr). Website gecontroleerd, wachtrij bijgewerkt.
 Geen nieuwe auto's: vandaag geen stories.
 Geen nieuwe auto's om te publiceren.
