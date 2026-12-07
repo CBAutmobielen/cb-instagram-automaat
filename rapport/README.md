@@ -1,12 +1,12 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Sunday 06-12-2026 15:06 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Monday 07-12-2026 17:33 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
 | Auto's op de website | 17 (15 beschikbaar) |
-| Verkoopklaar-controle | 17 auto's bekeken: 14 al op Instagram, 0 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
-| Nieuw verkoopklaar | 1: MINI 3-Deurs 2.0 Cooper S Chili |
+| Verkoopklaar-controle | 17 auto's bekeken: 14 al op Instagram, 1 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
+| Nieuw verkoopklaar | 0 |
 | Vandaag gepubliceerd | niets |
 | In de wachtrij | 1 |
 | Verkocht / uit wachtrij | geen |
@@ -34,9 +34,7 @@
 Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
 Website: 17 auto's gevonden, 15 beschikbaar
-op de site verschenen: MINI 3-Deurs 2.0 Cooper S Chili
-VERKOOPKLAAR: MINI 3-Deurs 2.0 Cooper S Chili (vraagprijs en echte foto's aanwezig; op de site sinds 2026-12-06) -> wachtrij
-Verkoopklaar-controle: 17 auto's bekeken | al op Instagram 14 | in wachtrij 0 (waarvan 1 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
+Verkoopklaar-controle: 17 auto's bekeken | al op Instagram 14 | in wachtrij 1 (waarvan 0 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
 Vandaag is geen publicatiedag (publicatiedagen: di, vr). Website gecontroleerd, wachtrij bijgewerkt.
 Geen nieuwe auto's: vandaag geen stories.
 Geen nieuwe auto's om te publiceren.
