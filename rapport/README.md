@@ -1,21 +1,23 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Monday 07-12-2026 17:33 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Tuesday 08-12-2026 18:30 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
-| Auto's op de website | 17 (15 beschikbaar) |
-| Verkoopklaar-controle | 17 auto's bekeken: 14 al op Instagram, 1 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
-| Nieuw verkoopklaar | 0 |
-| Vandaag gepubliceerd | niets |
-| In de wachtrij | 1 |
+| Auto's op de website | 18 (15 beschikbaar) |
+| Verkoopklaar-controle | 18 auto's bekeken: 14 al op Instagram, 1 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
+| Nieuw verkoopklaar | 1: MINI Clubman 2.0 John Cooper Works ALL4 Chili |
+| Vandaag gepubliceerd | MINI 3-Deurs 2.0 Cooper S Chili, MINI Clubman 2.0 John Cooper Works ALL4 Chili (story gemaakt, niet gepost) |
+| In de wachtrij | 0 |
 | Verkocht / uit wachtrij | geen |
+
+## Prijs- en kilometerwijzigingen
+
+- Hyundai Tucson 1.6 T-GDi Comfort 4WD: prijs € 15.900 -> € 16.400
 
 ## Wachtrij
 
-| Gepland | Auto | Prijs | Ontdekt |
-|---|---|---|---|
-| 2026-12-08 | [MINI 3-Deurs 2.0 Cooper S Chili](https://www.cbautomobielen.nl/aanbod/mini-3-deurs-2-0-cooper-s-chili-58708698) | € 19.900 | 2026-12-06 |
+Leeg. Nieuwe auto's op de website komen hier automatisch in.
 
 ## Laatst gepubliceerd
 
@@ -33,9 +35,11 @@
 ```
 Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
-Website: 17 auto's gevonden, 15 beschikbaar
-Verkoopklaar-controle: 17 auto's bekeken | al op Instagram 14 | in wachtrij 1 (waarvan 0 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
-Vandaag is geen publicatiedag (publicatiedagen: di, vr). Website gecontroleerd, wachtrij bijgewerkt.
-Geen nieuwe auto's: vandaag geen stories.
+Website: 18 auto's gevonden, 15 beschikbaar
+op de site verschenen: MINI Clubman 2.0 John Cooper Works ALL4 Chili
+VERKOOPKLAAR: MINI Clubman 2.0 John Cooper Works ALL4 Chili (vraagprijs en echte foto's aanwezig; op de site sinds 2026-12-08) -> wachtrij
+Verkoopklaar-controle: 18 auto's bekeken | al op Instagram 14 | in wachtrij 1 (waarvan 1 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
+STORY gemaakt: MINI 3-Deurs 2.0 Cooper S Chili -> stories/2026-12-08/58708698.png
+STORY gemaakt: MINI Clubman 2.0 John Cooper Works ALL4 Chili -> stories/2026-12-08/58758112.png
 Geen nieuwe auto's om te publiceren.
 ```
