@@ -103,7 +103,7 @@ def html(c):
                 '<path d="M11 19.5L29 12l-5.5 17-4.2-6.3-6.8-3.2z M19.3 22.7L29 12" stroke="#fff" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>')
     body = f"""
 <div class="pad" style="top:262px;display:flex;justify-content:space-between;align-items:center">
-  <img src="{R.LOGO}" style="height:42px;display:block"><div class="pill"><i></i>Nieuw binnen</div>
+  <img src="{R.LOGO}" style="height:42px;display:block"><div class="pill"><i></i>{E(c.get('label') or 'Nieuw binnen')}</div>
 </div>
 {R.ph(c, 'hero', 0, 336, 1080, 770)}
 <div class="fade" style="top:336px;height:90px;transform:rotate(180deg)"></div>

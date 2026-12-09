@@ -347,16 +347,31 @@ def story_voor(vid, it, doelmap):
         fout = ['eerste foto van de advertentie niet gevonden']
     # Hoogtepunten die Christian zelf opgeeft (stories/hoogtepunten.json) gaan voor de automatische keuze
     eigen_pad = os.path.join(config.ROOT, 'stories', 'hoogtepunten.json')
-    eigen = json.load(open(eigen_pad)).get(vid) if os.path.exists(eigen_pad) else None
+    instelling = json.load(open(eigen_pad)).get(vid) if os.path.exists(eigen_pad) else None
+    if isinstance(instelling, list):
+        instelling = {'hoogtepunten': instelling}
+    instelling = instelling or {}
+    eigen = instelling.get('hoogtepunten')
     if eigen:
         car['v2']['opties'] = list(eigen) + [o for o in car['v2']['opties'] if o not in eigen]
         car['v2']['eigen_hoogtepunten'] = True
     c = dict(slug=vid, price=car['price'], photos=car['photos'], pos=car.get('pos', {}), v2=car['v2'])
     out = os.path.join(doelmap, vid + '.png')
     issues = asyncio.run(story_v2.render(c, out))
+    # extra story-afbeeldingen met een andere foto van dezelfde advertentie (bv. achterkant), zelfde opmaak
+    extra = []
+    for k, ef in enumerate(instelling.get('extra_fotos', []), start=2):
+        nr, label = (ef['foto'], ef.get('label')) if isinstance(ef, dict) else (ef, None)
+        if not os.path.exists(os.path.join(fotodir, nr + '.jpg')):
+            issues.append(f'extra foto {nr} niet gevonden'); continue
+        c2 = dict(c, photos=dict(car['photos'], hero=nr), label=label)
+        out2 = os.path.join(doelmap, f'{vid}_{k}.png')
+        issues += asyncio.run(story_v2.render(c2, out2))
+        extra.append(os.path.relpath(out2, config.ROOT))
     info = {'id': vid, 'titel': vers['title'], 'url': it['url'], 'prijs': car['price'], 'kern': car['v2']['kern'],
             'hoogtepunten': story_v2.hoogtepunten(car['v2']['opties'], 3, car['v2'].get('eigen_hoogtepunten')), 'cover': car['photos'].get('hero'),
             'problemen': fout + issues, 'notities': notities, 'png': os.path.relpath(out, config.ROOT),
+            'extra_png': extra,
             'tekst': story_v2.tekst_ideeen(vers['title'], car['v2'], car['price']),
             'opties_site': vers.get('opties') or vers.get('features') or [], 'opties_v2': car['v2']['opties']}
     json.dump(info, open(os.path.join(doelmap, vid + '.json'), 'w'), ensure_ascii=False, indent=1)
@@ -379,7 +394,9 @@ def stories_overzicht(doelmap, infos):
             continue
         raw = f"https://raw.githubusercontent.com/{config.GITHUB_REPOSITORY}/main/{i['png']}"
         L += [f"## {i['titel']}", '', f"- Prijs: {i['prijs']} · {' · '.join(i['kern'])}",
-              f"- Link voor de linksticker: {i['url']}", f'- Afbeelding: {raw}', '', '**Tekstideeën voor in je verhaal:**', '']
+              f"- Link voor de linksticker: {i['url']}", f'- Afbeelding: {raw}'] + [
+              f"- Afbeelding {n}: https://raw.githubusercontent.com/{config.GITHUB_REPOSITORY}/main/{e}" for n, e in enumerate(i.get('extra_png', []), start=2)] + [
+              '', '**Tekstideeën voor in je verhaal:**', '']
         for t in i.get('tekst', []):
             L += ['```', t, '```', '']
         L += [f'![story]({os.path.basename(i["png"])})', '']

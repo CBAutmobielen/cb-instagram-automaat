@@ -1,7 +1,15 @@
 {
- "58758112": [
-  "Harman Kardon audio",
-  "Panoramadak",
-  "Geventileerde remschijven"
- ]
+ "58758112": {
+  "hoogtepunten": [
+   "Harman Kardon audio",
+   "Panoramadak",
+   "Geventileerde remschijven"
+  ],
+  "extra_fotos": [
+   {
+    "foto": "14",
+    "label": "Split doors"
+   }
+  ]
+ }
 }
