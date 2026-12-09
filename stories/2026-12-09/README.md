@@ -10,14 +10,14 @@
 
 ```
 Net binnen! 🔥 MINI John Cooper Works Clubman 2.0 ALL4 Chili
-Sportstoelen, sportonderstel en comfort Access.
+Lederen bekleding, 19 inch lichtmetaal en sportstoelen.
 2017 · 149.720 km · 231 pk · € 17.400
 Tik op de link voor alle foto's 👆
 ```
 
 ```
 Wie wordt de nieuwe eigenaar? 🔑
-MINI John Cooper Works met sportstoelen, sportonderstel en comfort Access.
+MINI John Cooper Works met lederen bekleding, 19 inch lichtmetaal en sportstoelen.
 Nu bij CB Automobielen in Sneek · € 17.400
 ```
 
