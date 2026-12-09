@@ -70,8 +70,11 @@ def naam_en_uitvoering(v2):
     return naam, sub
 
 
-def hoogtepunten(opts, n=4):
-    """Cruise control altijd vooraan als de auto het heeft; daarna de sterkste opties uit de post."""
+def hoogtepunten(opts, n=4, eigen=False):
+    """Cruise control altijd vooraan als de auto het heeft; daarna de sterkste opties uit de post.
+    Met eigen=True (door Christian opgegeven) blijft zijn volgorde staan."""
+    if eigen:
+        return opts[:n]
     opts = [re.sub(r'^Airconditioning,? automatisch$', 'Automatische airco', o, flags=re.I) for o in opts]
     eerst = [o for o in opts if re.search(r'cruise', o, re.I)]
     rest = [o for o in opts if o not in eerst]
@@ -94,7 +97,7 @@ def html(c):
     jaar = next((k for k in kern if re.fullmatch(r'(19|20)\d\d', k)), '')
     pk = next((k for k in kern if 'pk' in k), '')
     naam, sub = naam_en_uitvoering(v2)
-    punten = ''.join(f'<div class="punt">{VINK}<span data-fit="440">{E(o)}</span></div>' for o in hoogtepunten(v2['opties'], 3))
+    punten = ''.join(f'<div class="punt">{VINK}<span data-fit="440">{E(o)}</span></div>' for o in hoogtepunten(v2['opties'], 3, v2.get('eigen_hoogtepunten')))
     rk = '<div class="rk" style="margin-top:6px">Rijklaar afgeleverd</div>' if v2.get('rijklaar') else ''   # alleen als het op de site staat
     dm_icoon = ('<svg width="40" height="40" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#EB5B28"/>'
                 '<path d="M11 19.5L29 12l-5.5 17-4.2-6.3-6.8-3.2z M19.3 22.7L29 12" stroke="#fff" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>')
@@ -161,7 +164,7 @@ async def render(c, out_png):
 def tekst_ideeen(titel, v2, prijs):
     """Twee korte tekstvoorstellen voor in het verhaal, alleen met gegevens van de website (geen verzinsels)."""
     naam, sub = naam_en_uitvoering(v2)
-    hp = hoogtepunten(v2['opties'], 3)
+    hp = hoogtepunten(v2['opties'], 3, v2.get('eigen_hoogtepunten'))
     kern = ' · '.join(k for k in v2['kern'] if k)
     def klein(o):   # 'Panoramadak' -> 'panoramadak', maar 'Head-Up Display', 'LED', 'Apple CarPlay' blijven zoals ze zijn
         w = o.split()[0] if o.split() else o

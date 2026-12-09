@@ -340,11 +340,17 @@ def story_voor(vid, it, doelmap):
         fout = []
     else:
         fout = ['eerste foto van de advertentie niet gevonden']
+    # Hoogtepunten die Christian zelf opgeeft (stories/hoogtepunten.json) gaan voor de automatische keuze
+    eigen_pad = os.path.join(config.ROOT, 'stories', 'hoogtepunten.json')
+    eigen = json.load(open(eigen_pad)).get(vid) if os.path.exists(eigen_pad) else None
+    if eigen:
+        car['v2']['opties'] = list(eigen) + [o for o in car['v2']['opties'] if o not in eigen]
+        car['v2']['eigen_hoogtepunten'] = True
     c = dict(slug=vid, price=car['price'], photos=car['photos'], pos=car.get('pos', {}), v2=car['v2'])
     out = os.path.join(doelmap, vid + '.png')
     issues = asyncio.run(story_v2.render(c, out))
     info = {'id': vid, 'titel': vers['title'], 'url': it['url'], 'prijs': car['price'], 'kern': car['v2']['kern'],
-            'hoogtepunten': story_v2.hoogtepunten(car['v2']['opties']), 'cover': car['photos'].get('hero'),
+            'hoogtepunten': story_v2.hoogtepunten(car['v2']['opties'], 3, car['v2'].get('eigen_hoogtepunten')), 'cover': car['photos'].get('hero'),
             'problemen': fout + issues, 'notities': notities, 'png': os.path.relpath(out, config.ROOT),
             'tekst': story_v2.tekst_ideeen(vers['title'], car['v2'], car['price']),
             'opties_site': vers.get('opties') or vers.get('features') or [], 'opties_v2': car['v2']['opties']}
