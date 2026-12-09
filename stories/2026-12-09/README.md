@@ -6,6 +6,7 @@
 - Link voor de linksticker: https://www.cbautomobielen.nl/aanbod/mini-clubman-2-0-john-cooper-works-all4-chili-58758112
 - Afbeelding: https://raw.githubusercontent.com/CBAutmobielen/cb-instagram-automaat/main/stories/2026-12-09/58758112.png
 - Afbeelding 2: https://raw.githubusercontent.com/CBAutmobielen/cb-instagram-automaat/main/stories/2026-12-09/58758112_2.png
+- Afbeelding 3: https://raw.githubusercontent.com/CBAutmobielen/cb-instagram-automaat/main/stories/2026-12-09/58758112_3.png
 
 **Tekstideeën voor in je verhaal:**
 
