@@ -10,14 +10,14 @@
 
 ```
 Net binnen! 🔥 MINI John Cooper Works Clubman 2.0 ALL4 Chili
-Lederen bekleding, 19 inch lichtmetaal en sportstoelen.
+Harman Kardon audio, panoramadak en geventileerde remschijven.
 2017 · 149.720 km · 231 pk · € 17.400
 Tik op de link voor alle foto's 👆
 ```
 
 ```
 Wie wordt de nieuwe eigenaar? 🔑
-MINI John Cooper Works met lederen bekleding, 19 inch lichtmetaal en sportstoelen.
+MINI John Cooper Works met harman Kardon audio, panoramadak en geventileerde remschijven.
 Nu bij CB Automobielen in Sneek · € 17.400
 ```
 
