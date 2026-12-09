@@ -168,7 +168,7 @@ def tekst_ideeen(titel, v2, prijs):
     kern = ' · '.join(k for k in v2['kern'] if k)
     def klein(o):   # 'Panoramadak' -> 'panoramadak', maar 'Head-Up Display', 'LED', 'Apple CarPlay' blijven zoals ze zijn
         w = o.split()[0] if o.split() else o
-        if len(o) < 2 or not o[1].islower() or re.search(r'[A-Z]', w[1:]) or w in ('Apple', 'Android', 'BMW') or re.search(r'\b[A-Z]{2,}\b', o.split(',')[0]):
+        if len(o) < 2 or not o[1].islower() or re.search(r'\s[A-Z]', o) or re.search(r'[A-Z]', w[1:]) or w in ('Apple', 'Android', 'BMW') or re.search(r'\b[A-Z]{2,}\b', o.split(',')[0]):
             return o
         return o[0].lower() + o[1:]
     hp = [hp[0]] + [klein(o) for o in hp[1:]] if hp else []
