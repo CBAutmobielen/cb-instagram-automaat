@@ -31,7 +31,8 @@ PRIO = [
     (r'carplay|android auto', 8, 'phone'), (r'mmi navigatie plus|navigatie (plus|pro)|discover pro', 8, 'nav'),
     (r'navigati', 7, 'nav'), (r'keyless|comfortsleutel|comfort access|kessy', 7, 'key'),
     (r'achteruitrijcamera|camera', 7, 'cam'), (r'led (koplamp|verlichting)|led-koplamp|xenon', 7, 'licht'),
-    (r'(\d{2}).{0,3}(inch|")|lichtmetalen velgen', 6, 'velg'), (r'trekhaak', 6, 'trek'),
+    (r'\b(19|2[0-3])\s?(inch|"|”)', 8.5, 'velg'), (r'(\d{2}).{0,3}(inch|")|lichtmetalen velgen', 6, 'velg'),
+    (r'^leder\b|^lederen interieur|^leder(en)? (cross|dakota|vernasca|nappa|merino|sensatec)', 9, 'leder'), (r'trekhaak', 6, 'trek'),
     (r'elektrische achterklep', 6, 'klep'), (r'climate control|climatronic|klimaatregeling|comfortairco|airco \(automatisch\)|automatische airco', 5, 'airco'),
     (r'parkeerhulp|parkeersensor|pdc|park distance', 5, 'pdc'), (r'dodehoek|side assist|blind spot', 5, 'bsm'),
     (r'stuurverwarming', 5, 'stuurverw'), (r'cruise ?control', 4, 'cruise'), (r'privacy glass|getint', 3, 'tint'),
@@ -54,6 +55,8 @@ HERSCHRIJF = [
     (r'^elektrisch panorama.*dak$', 'Elektrisch panoramadak'),
     (r'^parkeersensoren voor en achter$', 'PDC voor en achter'),
     (r'^(\d{2})\s?(inch|"|”)\s+lichtmetalen velgen$', r'\1 inch lichtmetaal'),
+    (r'^(\d{2})\s?(inch|"|”)\s+lichtmetalen velgen\b.*$', r'\1 inch lichtmetaal'),
+    (r'^leder\b(?!.*stof).*$|^lederen interieur.*$', 'Lederen bekleding'),
     (r'^lichtmetalen velgen\s*(\d{2})\s*(inch|"|”)?$', r'\1 inch lichtmetaal'),
     (r'^lederen multifunctioneel stuur(wiel)?$', 'Lederen multifunctiestuur'),
     (r'^harman kardon.*$', 'Harman Kardon audio'),
@@ -89,7 +92,7 @@ def netjes(o):
 # Duitse/Engelse optieteksten (importfeeds) -> Nederlandse kortere naam, prioriteit, groep.
 VERTAAL = [
     (r'r(ü|ue)ckfahrkamera|rear view camera|reversing camera', 'Achteruitrijcamera', 7, 'cam'),
-    (r'keyless access|schl(ü|ue)ssellos|keyless entry', 'Keyless entry & start', 7, 'key'),
+    (r'keyless access|schl(ü|ue)ssellos|keyless entry|^comfort access$', 'Keyless entry & start', 7, 'key'),
     (r'einparkhilfe.*front.*heck|park.*front.*rear|parking sensors front and rear', 'PDC voor en achter', 6, 'pdc'),
     (r'einparkhilfe|parking sensor', 'Parkeersensoren', 5, 'pdc'),
     (r'wireless charging|induktive', 'Draadloos laden', 6, 'laden'),
