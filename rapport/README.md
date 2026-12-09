@@ -1,23 +1,25 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Tuesday 08-12-2026 18:30 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Wednesday 09-12-2026 19:37 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
-| Auto's op de website | 18 (15 beschikbaar) |
-| Verkoopklaar-controle | 18 auto's bekeken: 14 al op Instagram, 1 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
-| Nieuw verkoopklaar | 1: MINI Clubman 2.0 John Cooper Works ALL4 Chili |
-| Vandaag gepubliceerd | MINI 3-Deurs 2.0 Cooper S Chili, MINI Clubman 2.0 John Cooper Works ALL4 Chili (story gemaakt, niet gepost) |
-| In de wachtrij | 0 |
+| Auto's op de website | 20 (16 beschikbaar) |
+| Verkoopklaar-controle | 20 auto's bekeken: 16 al op Instagram, 0 in wachtrij, 1 nog niet verkoopklaar, 2 oude voorraad |
+| Nieuw verkoopklaar | 1: Toyota Aygo 1.0 VVT-i x-now |
+| Vandaag gepubliceerd | niets |
+| In de wachtrij | 1 |
 | Verkocht / uit wachtrij | geen |
 
 ## Prijs- en kilometerwijzigingen
 
-- Hyundai Tucson 1.6 T-GDi Comfort 4WD: prijs € 15.900 -> € 16.400
+- Kia Picanto 1.0 CVVT EconomyPlusLine: prijs € 6.500 -> € 6.700
 
 ## Wachtrij
 
-Leeg. Nieuwe auto's op de website komen hier automatisch in.
+| Gepland | Auto | Prijs | Ontdekt |
+|---|---|---|---|
+| 2026-12-11 | [Toyota Aygo 1.0 VVT-i x-now](https://www.cbautomobielen.nl/aanbod/toyota-aygo-1-0-vvt-i-x-now-58783055) | € 5.450 | 2026-12-09 |
 
 ## Laatst gepubliceerd
 
@@ -30,16 +32,26 @@ Leeg. Nieuwe auto's op de website komen hier automatisch in.
 | 2026-10-27 10:54 | Volkswagen Polo 1.0 TSI 81kW UNITED | [bekijk](https://www.instagram.com/p/De_lOXOloTr/) |
 | 2026-10-22 17:16 | Audi A3 Sportback 1.4 e-tron PHEV Ambition Pro Line plus | [bekijk](https://www.instagram.com/p/DezSIhdkYf_/) |
 
+## Op de site, nog niet verkoopklaar
+
+Bij iedere controle opnieuw bekeken. Zodra er een vraagprijs én echte foto's staan, gaan ze automatisch in de wachtrij, ook als ze al weken op de site staan.
+
+| Auto | Op de site sinds | Wat ontbreekt | Marktplaats |
+|---|---|---|---|
+| [Volkswagen up! 1.0 BMT move up!](https://www.cbautomobielen.nl/aanbod/volkswagen-up-1-0-bmt-move-up-58772611) | 2026-12-09 | nog geen vraagprijs (Op aanvraag) | niet gevonden |
+
 ## Verloop van deze run
 
 ```
 Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
-Website: 18 auto's gevonden, 15 beschikbaar
-op de site verschenen: MINI Clubman 2.0 John Cooper Works ALL4 Chili
-VERKOOPKLAAR: MINI Clubman 2.0 John Cooper Works ALL4 Chili (vraagprijs en echte foto's aanwezig; op de site sinds 2026-12-08) -> wachtrij
-Verkoopklaar-controle: 18 auto's bekeken | al op Instagram 14 | in wachtrij 1 (waarvan 1 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
-STORY gemaakt: MINI 3-Deurs 2.0 Cooper S Chili -> stories/2026-12-08/58708698.png
-STORY gemaakt: MINI Clubman 2.0 John Cooper Works ALL4 Chili -> stories/2026-12-08/58758112.png
+Website: 20 auto's gevonden, 16 beschikbaar
+op de site verschenen: Toyota Aygo 1.0 VVT-i x-now
+op de site verschenen: Volkswagen up! 1.0 BMT move up!
+VERKOOPKLAAR: Toyota Aygo 1.0 VVT-i x-now (vraagprijs en echte foto's aanwezig; op de site sinds 2026-12-09) -> wachtrij
+nog niet verkoopklaar: Volkswagen up! 1.0 BMT move up! (nog geen vraagprijs (Op aanvraag))
+Verkoopklaar-controle: 20 auto's bekeken | al op Instagram 16 | in wachtrij 0 (waarvan 1 nieuw) | nog niet verkoopklaar 1 | oude voorraad 2
+Vandaag is geen publicatiedag (publicatiedagen: di, vr). Website gecontroleerd, wachtrij bijgewerkt.
+Geen nieuwe auto's: vandaag geen stories.
 Geen nieuwe auto's om te publiceren.
 ```
