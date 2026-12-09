@@ -17,7 +17,7 @@ Tik op de link voor alle foto's 👆
 
 ```
 Wie wordt de nieuwe eigenaar? 🔑
-MINI John Cooper Works met harman Kardon audio, panoramadak en geventileerde remschijven.
+MINI John Cooper Works met Harman Kardon audio, panoramadak en geventileerde remschijven.
 Nu bij CB Automobielen in Sneek · € 17.400
 ```
 
