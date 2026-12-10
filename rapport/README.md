@@ -1,19 +1,15 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Wednesday 09-12-2026 19:37 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Thursday 10-12-2026 09:00 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
 | Auto's op de website | 20 (16 beschikbaar) |
-| Verkoopklaar-controle | 20 auto's bekeken: 16 al op Instagram, 0 in wachtrij, 1 nog niet verkoopklaar, 2 oude voorraad |
-| Nieuw verkoopklaar | 1: Toyota Aygo 1.0 VVT-i x-now |
+| Verkoopklaar-controle | 20 auto's bekeken: 16 al op Instagram, 1 in wachtrij, 1 nog niet verkoopklaar, 2 oude voorraad |
+| Nieuw verkoopklaar | 0 |
 | Vandaag gepubliceerd | niets |
 | In de wachtrij | 1 |
 | Verkocht / uit wachtrij | geen |
-
-## Prijs- en kilometerwijzigingen
-
-- Kia Picanto 1.0 CVVT EconomyPlusLine: prijs € 6.500 -> € 6.700
 
 ## Wachtrij
 
@@ -46,11 +42,7 @@ Bij iedere controle opnieuw bekeken. Zodra er een vraagprijs én echte foto's st
 Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
 Website: 20 auto's gevonden, 16 beschikbaar
-op de site verschenen: Toyota Aygo 1.0 VVT-i x-now
-op de site verschenen: Volkswagen up! 1.0 BMT move up!
-VERKOOPKLAAR: Toyota Aygo 1.0 VVT-i x-now (vraagprijs en echte foto's aanwezig; op de site sinds 2026-12-09) -> wachtrij
-nog niet verkoopklaar: Volkswagen up! 1.0 BMT move up! (nog geen vraagprijs (Op aanvraag))
-Verkoopklaar-controle: 20 auto's bekeken | al op Instagram 16 | in wachtrij 0 (waarvan 1 nieuw) | nog niet verkoopklaar 1 | oude voorraad 2
+Verkoopklaar-controle: 20 auto's bekeken | al op Instagram 16 | in wachtrij 1 (waarvan 0 nieuw) | nog niet verkoopklaar 1 | oude voorraad 2
 Vandaag is geen publicatiedag (publicatiedagen: di, vr). Website gecontroleerd, wachtrij bijgewerkt.
 Geen nieuwe auto's: vandaag geen stories.
 Geen nieuwe auto's om te publiceren.
