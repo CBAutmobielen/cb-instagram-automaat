@@ -1,21 +1,19 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Thursday 10-12-2026 09:00 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Friday 11-12-2026 22:38 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
 | Auto's op de website | 20 (16 beschikbaar) |
 | Verkoopklaar-controle | 20 auto's bekeken: 16 al op Instagram, 1 in wachtrij, 1 nog niet verkoopklaar, 2 oude voorraad |
 | Nieuw verkoopklaar | 0 |
-| Vandaag gepubliceerd | niets |
-| In de wachtrij | 1 |
+| Vandaag gepubliceerd | Toyota Aygo 1.0 VVT-i x-now (story gemaakt, niet gepost) |
+| In de wachtrij | 0 |
 | Verkocht / uit wachtrij | geen |
 
 ## Wachtrij
 
-| Gepland | Auto | Prijs | Ontdekt |
-|---|---|---|---|
-| 2026-12-11 | [Toyota Aygo 1.0 VVT-i x-now](https://www.cbautomobielen.nl/aanbod/toyota-aygo-1-0-vvt-i-x-now-58783055) | € 5.450 | 2026-12-09 |
+Leeg. Nieuwe auto's op de website komen hier automatisch in.
 
 ## Laatst gepubliceerd
 
@@ -39,11 +37,10 @@ Bij iedere controle opnieuw bekeken. Zodra er een vraagprijs én echte foto's st
 ## Verloop van deze run
 
 ```
-Instagram verbonden: @cbautomobielen | token: recent vernieuwd
+Instagram verbonden: @cbautomobielen | token: vernieuwd, geldig tot ca. 2027-02-09
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
 Website: 20 auto's gevonden, 16 beschikbaar
 Verkoopklaar-controle: 20 auto's bekeken | al op Instagram 16 | in wachtrij 1 (waarvan 0 nieuw) | nog niet verkoopklaar 1 | oude voorraad 2
-Vandaag is geen publicatiedag (publicatiedagen: di, vr). Website gecontroleerd, wachtrij bijgewerkt.
-Geen nieuwe auto's: vandaag geen stories.
+STORY gemaakt: Toyota Aygo 1.0 VVT-i x-now -> stories/2026-12-11/58783055.png
 Geen nieuwe auto's om te publiceren.
 ```
