@@ -1,12 +1,12 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Saturday 12-12-2026 21:19 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Sunday 13-12-2026 20:40 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
 | Auto's op de website | 20 (17 beschikbaar) |
-| Verkoopklaar-controle | 20 auto's bekeken: 17 al op Instagram, 0 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
-| Nieuw verkoopklaar | 1: Volkswagen up! 1.0 BMT move up! |
+| Verkoopklaar-controle | 20 auto's bekeken: 17 al op Instagram, 1 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
+| Nieuw verkoopklaar | 0 |
 | Vandaag gepubliceerd | niets |
 | In de wachtrij | 1 |
 | Verkocht / uit wachtrij | geen |
@@ -34,8 +34,7 @@
 Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
 Website: 20 auto's gevonden, 17 beschikbaar
-VERKOOPKLAAR: Volkswagen up! 1.0 BMT move up! (vraagprijs en echte foto's aanwezig; op de site sinds 2026-12-09) -> wachtrij
-Verkoopklaar-controle: 20 auto's bekeken | al op Instagram 17 | in wachtrij 0 (waarvan 1 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
+Verkoopklaar-controle: 20 auto's bekeken | al op Instagram 17 | in wachtrij 1 (waarvan 0 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
 Vandaag is geen publicatiedag (publicatiedagen: di, vr). Website gecontroleerd, wachtrij bijgewerkt.
 Geen nieuwe auto's: vandaag geen stories.
 Geen nieuwe auto's om te publiceren.
