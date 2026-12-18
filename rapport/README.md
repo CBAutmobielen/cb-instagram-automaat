@@ -1,28 +1,24 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Thursday 17-12-2026 12:22 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Friday 18-12-2026 11:54 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
-| Auto's op de website | 19 (15 beschikbaar) |
-| Verkoopklaar-controle | 19 auto's bekeken: 14 al op Instagram, 1 in wachtrij, 2 nog niet verkoopklaar, 2 oude voorraad |
+| Auto's op de website | 19 (16 beschikbaar) |
+| Verkoopklaar-controle | 19 auto's bekeken: 16 al op Instagram, 1 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
 | Nieuw verkoopklaar | 0 |
-| Vandaag gepubliceerd | niets |
-| In de wachtrij | 1 |
+| Vandaag gepubliceerd | Volkswagen up! 1.0 BMT move up! (story gemaakt, niet gepost) |
+| In de wachtrij | 0 |
 | Verkocht / uit wachtrij | geen |
 
 ## Prijs- en kilometerwijzigingen
 
-- Kia Picanto 1.0 CVVT EconomyPlusLine: prijs € 6.000 -> € 6.250
-- MINI 3-Deurs 2.0 Cooper S Chili Serious Business: prijs € 13.900 -> € 13.445
-- Volkswagen Golf Variant 1.0 TSI Trendline 116PK: prijs € 13.000 -> € 12.900
-- Volkswagen Polo 1.0 TSI Life Business DSG: prijs € 17.900 -> € 18.900
+- MINI 3-Deurs 1.5 Cooper Chili Serious Business: kilometerstand 78.000 km -> 78.426 km
+- MINI 5-Deurs 2.0 Cooper S Chili Serious Business: kilometerstand 138.000 km -> 138.818 km
 
 ## Wachtrij
 
-| Gepland | Auto | Prijs | Ontdekt |
-|---|---|---|---|
-| 2026-12-18 | [Volkswagen up! 1.0 BMT move up!](https://www.cbautomobielen.nl/aanbod/volkswagen-up-1-0-bmt-move-up-58772611) | € 10.400 | 2026-12-12 |
+Leeg. Nieuwe auto's op de website komen hier automatisch in.
 
 ## Laatst gepubliceerd
 
@@ -49,11 +45,8 @@ Bij iedere controle opnieuw bekeken. Zodra er een vraagprijs én echte foto's st
 ```
 Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
-Website: 19 auto's gevonden, 15 beschikbaar
-op de site verschenen: MINI 3-Deurs 1.5 Cooper Chili Serious Business
-nog niet verkoopklaar: MINI 3-Deurs 1.5 Cooper Chili Serious Business (nog geen vraagprijs (Op aanvraag))
-Verkoopklaar-controle: 19 auto's bekeken | al op Instagram 14 | in wachtrij 1 (waarvan 0 nieuw) | nog niet verkoopklaar 2 | oude voorraad 2
-Vandaag is geen publicatiedag (publicatiedagen: di, vr). Website gecontroleerd, wachtrij bijgewerkt.
-Geen nieuwe auto's: vandaag geen stories.
+Website: 19 auto's gevonden, 16 beschikbaar
+Verkoopklaar-controle: 19 auto's bekeken | al op Instagram 16 | in wachtrij 1 (waarvan 0 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
+STORY gemaakt: Volkswagen up! 1.0 BMT move up! -> stories/2026-12-18/58772611.png
 Geen nieuwe auto's om te publiceren.
 ```
