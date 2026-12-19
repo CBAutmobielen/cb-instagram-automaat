@@ -1,20 +1,20 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Friday 18-12-2026 11:54 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Saturday 19-12-2026 11:26 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
-| Auto's op de website | 19 (16 beschikbaar) |
-| Verkoopklaar-controle | 19 auto's bekeken: 16 al op Instagram, 1 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
+| Auto's op de website | 18 (16 beschikbaar) |
+| Verkoopklaar-controle | 18 auto's bekeken: 16 al op Instagram, 0 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
 | Nieuw verkoopklaar | 0 |
-| Vandaag gepubliceerd | Volkswagen up! 1.0 BMT move up! (story gemaakt, niet gepost) |
+| Vandaag gepubliceerd | niets |
 | In de wachtrij | 0 |
 | Verkocht / uit wachtrij | geen |
 
 ## Prijs- en kilometerwijzigingen
 
-- MINI 3-Deurs 1.5 Cooper Chili Serious Business: kilometerstand 78.000 km -> 78.426 km
-- MINI 5-Deurs 2.0 Cooper S Chili Serious Business: kilometerstand 138.000 km -> 138.818 km
+- MINI 3-Deurs 2.0 Cooper S Chili: prijs € 19.900 -> € 19.400
+- Toyota Aygo 1.0 VVT-i x-now: prijs € 5.450 -> € 4.950
 
 ## Wachtrij
 
@@ -43,10 +43,11 @@ Bij iedere controle opnieuw bekeken. Zodra er een vraagprijs én echte foto's st
 ## Verloop van deze run
 
 ```
-Instagram verbonden: @cbautomobielen | token: recent vernieuwd
+Instagram verbonden: @cbautomobielen | token: vernieuwd, geldig tot ca. 2027-02-17
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
-Website: 19 auto's gevonden, 16 beschikbaar
-Verkoopklaar-controle: 19 auto's bekeken | al op Instagram 16 | in wachtrij 1 (waarvan 0 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
-STORY gemaakt: Volkswagen up! 1.0 BMT move up! -> stories/2026-12-18/58772611.png
+Website: 18 auto's gevonden, 16 beschikbaar
+Verkoopklaar-controle: 18 auto's bekeken | al op Instagram 16 | in wachtrij 0 (waarvan 0 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
+Vandaag is geen publicatiedag (publicatiedagen: di, vr). Website gecontroleerd, wachtrij bijgewerkt.
+Geen nieuwe auto's: vandaag geen stories.
 Geen nieuwe auto's om te publiceren.
 ```
