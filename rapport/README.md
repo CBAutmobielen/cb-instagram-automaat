@@ -1,6 +1,6 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Sunday 20-12-2026 11:31 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Monday 21-12-2026 13:30 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
@@ -10,6 +10,10 @@
 | Vandaag gepubliceerd | niets |
 | In de wachtrij | 0 |
 | Verkocht / uit wachtrij | geen |
+
+## Prijs- en kilometerwijzigingen
+
+- MINI 5-Deurs 2.0 Cooper S Chili Serious Business: kilometerstand 138.818 km -> 138.819 km
 
 ## Wachtrij
 
