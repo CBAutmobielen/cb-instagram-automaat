@@ -1,15 +1,22 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Tuesday 22-12-2026 13:21 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Wednesday 23-12-2026 12:57 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ⚠️ 1 fout(en)
 
 | | |
 |---|---|
-| Auto's op de website | 18 (16 beschikbaar) |
-| Verkoopklaar-controle | 18 auto's bekeken: 16 al op Instagram, 0 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
+| Auto's op de website | onbekend (? beschikbaar) |
+| Verkoopklaar-controle | niet uitgevoerd |
 | Nieuw verkoopklaar | 0 |
 | Vandaag gepubliceerd | niets |
 | In de wachtrij | 0 |
 | Verkocht / uit wachtrij | geen |
+
+## Fouten
+
+- Website: aanbodpagina niet bereikbaar: Page.goto: net::ERR_TIMED_OUT at https://www.cbautomobielen.nl/aanbod/
+Call log:
+  - navigating to "https://www.cbautomobielen.nl/aanbod/", waiting until "networkidle"
+
 
 ## Wachtrij
 
@@ -26,22 +33,9 @@ Leeg. Nieuwe auto's op de website komen hier automatisch in.
 | 2026-10-27 10:54 | Volkswagen Polo 1.0 TSI 81kW UNITED | [bekijk](https://www.instagram.com/p/De_lOXOloTr/) |
 | 2026-10-22 17:16 | Audi A3 Sportback 1.4 e-tron PHEV Ambition Pro Line plus | [bekijk](https://www.instagram.com/p/DezSIhdkYf_/) |
 
-## Op de site, nog niet verkoopklaar
-
-Bij iedere controle opnieuw bekeken. Zodra er een vraagprijs én echte foto's staan, gaan ze automatisch in de wachtrij, ook als ze al weken op de site staan.
-
-| Auto | Op de site sinds | Wat ontbreekt | Marktplaats |
-|---|---|---|---|
-| [MINI 5-Deurs 2.0 Cooper S Chili Serious Business](https://www.cbautomobielen.nl/aanbod/mini-5-deurs-2-0-cooper-s-chili-serious-business-58904766) | 2026-12-16 | nog geen echte foto's (3 foto's, minimaal 8) | niet gevonden |
-| [MINI 3-Deurs 1.5 Cooper Chili Serious Business](https://www.cbautomobielen.nl/aanbod/mini-3-deurs-1-5-cooper-chili-serious-business-58962369) | 2026-12-17 | nog geen vraagprijs (Op aanvraag) | niet gevonden |
-
 ## Verloop van deze run
 
 ```
 Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
-Website: 18 auto's gevonden, 16 beschikbaar
-Verkoopklaar-controle: 18 auto's bekeken | al op Instagram 16 | in wachtrij 0 (waarvan 0 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
-Geen nieuwe auto's: vandaag geen stories.
-Geen nieuwe auto's om te publiceren.
 ```

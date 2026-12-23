@@ -2506,6 +2506,16 @@
    "nieuw": 0,
    "gepubliceerd": null,
    "fouten": []
+  },
+  {
+   "datum": "2026-12-23",
+   "tijd": "12:57",
+   "modus": "dagelijks",
+   "nieuw": 0,
+   "gepubliceerd": null,
+   "fouten": [
+    "Website: aanbodpagina niet bereikbaar: Page.goto: net::ERR_TIMED_OUT at https://www.cbautomobielen.nl/aanbod/\nCall log:\n  - navigating to \"https://www.cbautomobielen.nl/aanbod/\", waiting until \"networkidle\"\n"
+   ]
   }
  ]
 }
