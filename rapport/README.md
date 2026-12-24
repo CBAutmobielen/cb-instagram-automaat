@@ -1,27 +1,15 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Wednesday 23-12-2026 19:34 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
+**Laatste controle:** Thursday 24-12-2026 13:02 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ✅ geen fouten
 
 | | |
 |---|---|
-| Auto's op de website | 17 (15 beschikbaar) |
-| Verkoopklaar-controle | 17 auto's bekeken: 15 al op Instagram, 0 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
+| Auto's op de website | 16 (15 beschikbaar) |
+| Verkoopklaar-controle | 16 auto's bekeken: 14 al op Instagram, 0 in wachtrij, 0 nog niet verkoopklaar, 2 oude voorraad |
 | Nieuw verkoopklaar | 0 |
 | Vandaag gepubliceerd | niets |
 | In de wachtrij | 0 |
 | Verkocht / uit wachtrij | geen |
-
-## Prijs- en kilometerwijzigingen
-
-- Audi A3 Sportback 1.4 e-tron PHEV Ambition Pro Line plus: prijs € 11.900 -> € 11.800
-- Kia Picanto 1.0 CVVT EconomyPlusLine: prijs € 6.250 -> € 6.200
-- MINI 3-Deurs 2.0 Cooper S Chili Serious Business: prijs € 13.445 -> € 13.400
-- MINI Cooper S Cabrio 2.0 Chili Serious Business: prijs € 16.900 -> € 17.900
-- Suzuki Swift 1.2 Comfort: prijs € 10.900 -> € 10.800
-- Toyota Aygo 1.0 VVT-i x-now: prijs € 4.950 -> € 4.900
-- Volkswagen Golf Variant 1.0 TSI Trendline 116PK: prijs € 12.900 -> € 12.800
-- Volkswagen Polo 1.0 TSI Life Business DSG: prijs € 18.900 -> € 18.800
-- Volkswagen up! 1.0 BMT move up!: prijs € 10.400 -> € 9.900
 
 ## Wachtrij
 
@@ -52,8 +40,8 @@ Bij iedere controle opnieuw bekeken. Zodra er een vraagprijs én echte foto's st
 ```
 Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
-Website: 17 auto's gevonden, 15 beschikbaar
-Verkoopklaar-controle: 17 auto's bekeken | al op Instagram 15 | in wachtrij 0 (waarvan 0 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
+Website: 16 auto's gevonden, 15 beschikbaar
+Verkoopklaar-controle: 16 auto's bekeken | al op Instagram 14 | in wachtrij 0 (waarvan 0 nieuw) | nog niet verkoopklaar 0 | oude voorraad 2
 Vandaag is geen publicatiedag (publicatiedagen: di, vr). Website gecontroleerd, wachtrij bijgewerkt.
 Geen nieuwe auto's: vandaag geen stories.
 Geen nieuwe auto's om te publiceren.
