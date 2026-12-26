@@ -2611,6 +2611,16 @@
    "fouten": [
     "Website: aanbodpagina gaf 0 auto's; mogelijk storing of gewijzigde website. Er is niets aangepast."
    ]
+  },
+  {
+   "datum": "2026-12-26",
+   "tijd": "18:11",
+   "modus": "dagelijks",
+   "nieuw": 0,
+   "gepubliceerd": null,
+   "fouten": [
+    "Website: aanbodpagina niet bereikbaar: Page.goto: net::ERR_TIMED_OUT at https://www.cbautomobielen.nl/aanbod/\nCall log:\n  - navigating to \"https://www.cbautomobielen.nl/aanbod/\", waiting until \"networkidle\"\n"
+   ]
   }
  ]
 }

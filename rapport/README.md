@@ -1,6 +1,6 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Saturday 26-12-2026 12:24 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ⚠️ 1 fout(en)
+**Laatste controle:** Saturday 26-12-2026 18:11 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ⚠️ 1 fout(en)
 
 | | |
 |---|---|
@@ -13,7 +13,10 @@
 
 ## Fouten
 
-- Website: aanbodpagina gaf 0 auto's; mogelijk storing of gewijzigde website. Er is niets aangepast.
+- Website: aanbodpagina niet bereikbaar: Page.goto: net::ERR_TIMED_OUT at https://www.cbautomobielen.nl/aanbod/
+Call log:
+  - navigating to "https://www.cbautomobielen.nl/aanbod/", waiting until "networkidle"
+
 
 ## Wachtrij
 
@@ -33,6 +36,6 @@ Leeg. Nieuwe auto's op de website komen hier automatisch in.
 ## Verloop van deze run
 
 ```
-Instagram verbonden: @cbautomobielen | token: vernieuwd, geldig tot ca. 2027-02-24
+Instagram verbonden: @cbautomobielen | token: recent vernieuwd
 Instagram publicatielimiet: 0 van 50 gebruikt (24 uur)
 ```
