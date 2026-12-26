@@ -2601,6 +2601,16 @@
    "nieuw": 0,
    "gepubliceerd": null,
    "fouten": []
+  },
+  {
+   "datum": "2026-12-26",
+   "tijd": "12:25",
+   "modus": "dagelijks",
+   "nieuw": 0,
+   "gepubliceerd": null,
+   "fouten": [
+    "Website: aanbodpagina gaf 0 auto's; mogelijk storing of gewijzigde website. Er is niets aangepast."
+   ]
   }
  ]
 }
