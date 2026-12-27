@@ -1,6 +1,6 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Saturday 26-12-2026 18:11 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ⚠️ 1 fout(en)
+**Laatste controle:** Sunday 27-12-2026 12:32 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ⚠️ 1 fout(en)
 
 | | |
 |---|---|
@@ -13,10 +13,7 @@
 
 ## Fouten
 
-- Website: aanbodpagina niet bereikbaar: Page.goto: net::ERR_TIMED_OUT at https://www.cbautomobielen.nl/aanbod/
-Call log:
-  - navigating to "https://www.cbautomobielen.nl/aanbod/", waiting until "networkidle"
-
+- Website: aanbodpagina gaf 0 auto's; mogelijk storing of gewijzigde website. Er is niets aangepast.
 
 ## Wachtrij
 
