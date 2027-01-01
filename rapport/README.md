@@ -1,6 +1,6 @@
 # Instagram-automaat CB Automobielen
 
-**Laatste controle:** Thursday 31-12-2026 21:21 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ⚠️ 2 fout(en)
+**Laatste controle:** Friday 01-01-2027 14:20 (Europe/Amsterdam) · modus: **dagelijks (publiceren UIT)** · ⚠️ 2 fout(en)
 
 | | |
 |---|---|
@@ -14,10 +14,7 @@
 ## Fouten
 
 - Instagram-verbinding: geen geldig Instagram-token: Instagram-fout 190/0: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.. Maak een nieuw token aan (zie HANDLEIDING.md).
-- Website: aanbodpagina niet bereikbaar: Page.goto: net::ERR_TIMED_OUT at https://www.cbautomobielen.nl/aanbod/
-Call log:
-  - navigating to "https://www.cbautomobielen.nl/aanbod/", waiting until "networkidle"
-
+- Website: aanbodpagina gaf 0 auto's; mogelijk storing of gewijzigde website. Er is niets aangepast.
 
 ## Wachtrij
 
