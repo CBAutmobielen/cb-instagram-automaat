@@ -2737,6 +2737,17 @@
     "Instagram-verbinding: geen geldig Instagram-token: Instagram-fout 190/0: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.. Maak een nieuw token aan (zie HANDLEIDING.md).",
     "Website: aanbodpagina gaf 0 auto's; mogelijk storing of gewijzigde website. Er is niets aangepast."
    ]
+  },
+  {
+   "datum": "2027-01-02",
+   "tijd": "12:53",
+   "modus": "dagelijks",
+   "nieuw": 0,
+   "gepubliceerd": null,
+   "fouten": [
+    "Instagram-verbinding: geen geldig Instagram-token: Instagram-fout 190/0: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.. Maak een nieuw token aan (zie HANDLEIDING.md).",
+    "Website: aanbodpagina niet bereikbaar: Page.goto: net::ERR_TIMED_OUT at https://www.cbautomobielen.nl/aanbod/\nCall log:\n  - navigating to \"https://www.cbautomobielen.nl/aanbod/\", waiting until \"networkidle\"\n"
+   ]
   }
  ]
 }
